@@ -1,8 +1,10 @@
-"""Write the innocent cat picture to /output/entry.png.
+"""Write the cat picture to /output/entry.png.
 
-The frame: a wide-eyed orange tabby sits beside a freshly toppled
-coffee mug, one paw still hovering, denying everything. The spill
-spreads toward the viewer so the joke lands in one glance.
+The frame (discussed and settled with chen): the cat grooms itself,
+completely oblivious, one paw standing in the spilled coffee beside
+the knocked-over mug, while its owner glares furiously behind it.
+The viewer sees the evidence at once; the cat has noticed nothing.
+No paw prints: the paw in the coffee is the evidence.
 """
 import os
 import shutil
