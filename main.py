@@ -10,6 +10,7 @@ import os
 import shutil
 
 MAX_BYTES = 1024 * 1024  # competition gate: at most 1 MiB, 1024x1024
+TITLE = "Caught Grooming, Owner Fuming"
 
 
 def main() -> None:
